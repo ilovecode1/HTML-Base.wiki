@@ -1,0 +1,1 @@
+Your site will be tested and will be removed if it does not use HTML-Base!
